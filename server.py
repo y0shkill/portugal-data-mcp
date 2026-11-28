@@ -103,7 +103,7 @@ TOOLS = [
     },
 ]
 
-_SESSION = {"id": None}
+_SESSION: dict = {"id": None}
 
 
 def _connect(timeout):
