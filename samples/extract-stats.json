@@ -1,0 +1,65 @@
+{
+  "records": 3360,
+  "entities": 888,
+  "total_base_value_eur": 4087674042.86,
+  "rows_with_base_value": 3276,
+  "rows_without_base_value": 84,
+  "columns": [
+    "id",
+    "titulo",
+    "entidade",
+    "tipo_ato",
+    "tipo_procedimento",
+    "preco_base_eur",
+    "preco_base",
+    "data_publicacao",
+    "prazo_propostas",
+    "url"
+  ],
+  "publication_window": [
+    "01-10-2026",
+    "30-10-2026"
+  ],
+  "top_entities_by_base_value": [
+    {
+      "entity": "CP - Comboios de Portugal, EPE",
+      "base_value_eur": 519080792.91
+    },
+    {
+      "entity": "Metro do Porto, SA",
+      "base_value_eur": 465129105.0
+    },
+    {
+      "entity": "Administração Central do Sistema de Saúde, IP",
+      "base_value_eur": 426945473.85
+    },
+    {
+      "entity": "Município de Aveiro",
+      "base_value_eur": 166620947.87
+    },
+    {
+      "entity": "Infraestruturas de Portugal, SA",
+      "base_value_eur": 125027269.26
+    },
+    {
+      "entity": "Comunidade Intermunicipal do Algarve",
+      "base_value_eur": 105612254.0
+    },
+    {
+      "entity": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+      "base_value_eur": 71481405.0
+    },
+    {
+      "entity": "Unidade Local de Saúde de Coimbra, E. P. E.",
+      "base_value_eur": 61833395.0
+    },
+    {
+      "entity": "Entidade de Serviços Partilhados da Administração Pública, I.P.",
+      "base_value_eur": 41310198.88
+    },
+    {
+      "entity": "Polícia de Segurança Pública",
+      "base_value_eur": 40940202.47
+    }
+  ]
+}
